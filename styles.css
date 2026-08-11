@@ -461,6 +461,118 @@ h3 {
   margin: 0;
 }
 
+/* Forge Tools project page: practical, modular, and a little more technical. */
+body.forge-tools-page {
+  --panel-sheen: rgba(240, 120, 50, 0.065);
+}
+
+.forge-hero h1 {
+  font-size: clamp(3rem, 6.2vw, 5.8rem);
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.button-secondary {
+  background: rgba(24, 16, 12, 0.72);
+  color: var(--text);
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background: var(--panel-strong);
+  border-color: var(--accent-soft);
+  transform: translateY(-2px);
+}
+
+.download-note {
+  margin: 0.85rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.step-grid,
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.step-grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step-card,
+.portable-note,
+.cta-panel {
+  position: relative;
+  border: 1px solid var(--line);
+  border-top-color: var(--line-strong);
+  background: var(--panel);
+}
+
+.step-card {
+  min-height: 255px;
+  padding: 1.6rem;
+  border-left: 2px solid rgba(185, 120, 66, 0.48);
+}
+
+.step-card p,
+.portable-note p:last-child,
+.cta-panel p {
+  color: var(--muted);
+}
+
+.step-number {
+  display: block;
+  margin-bottom: 1.5rem;
+  color: var(--accent-hot);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.portable-note {
+  margin-top: 1.25rem;
+  padding: 1.5rem 1.7rem;
+  border-left: 4px solid var(--accent);
+}
+
+.portable-note p:last-child {
+  margin-bottom: 0;
+}
+
+.compact-card {
+  min-height: 245px;
+}
+
+.cta-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 2.5rem;
+  padding: 2rem;
+  border-left: 4px solid var(--accent);
+}
+
+.cta-panel h2 {
+  margin-bottom: 0.7rem;
+}
+
+.cta-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.cta-panel .button {
+  flex: 0 0 auto;
+}
+
 /* Null Reverie project page: same structure, intentionally colder and more mournful. */
 body.null-reverie-page {
   --bg: #080708;
@@ -549,7 +661,9 @@ body.null-reverie-page::before {
   .hero-grid,
   .section-heading,
   .contact-panel,
-  .project-grid {
+  .project-grid,
+  .step-grid,
+  .feature-grid {
     grid-template-columns: 1fr;
   }
 
@@ -561,6 +675,11 @@ body.null-reverie-page::before {
 
   .project-card {
     min-height: 240px;
+  }
+
+  .cta-panel {
+    align-items: flex-start;
+    flex-direction: column;
   }
 
   .hero::before {
