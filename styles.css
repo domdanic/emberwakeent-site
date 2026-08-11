@@ -479,6 +479,18 @@ h3 {
   transition: transform 150ms ease;
 }
 
+.inline-link {
+  color: var(--accent-soft);
+  font-weight: 750;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.inline-link:hover,
+.inline-link:focus-visible {
+  color: var(--text);
+}
+
 .text-link:hover,
 .text-link:focus-visible {
   color: var(--text);
@@ -634,6 +646,33 @@ body.forge-tools-page {
   flex: 0 0 auto;
 }
 
+.credits-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+  padding: 2rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--copper);
+  background:
+    linear-gradient(145deg, rgba(211, 91, 34, 0.04), transparent 38%),
+    var(--panel);
+}
+
+.credits-panel h2 {
+  margin-bottom: 0;
+  font-size: clamp(1.8rem, 3.2vw, 2.8rem);
+}
+
+.credits-copy p {
+  color: var(--muted);
+}
+
+.credits-copy .text-link {
+  display: inline-block;
+  margin-top: 0.25rem;
+}
+
 /* Null Reverie project page: same structure, intentionally colder and more mournful. */
 body.null-reverie-page {
   --bg: #080708;
@@ -724,7 +763,8 @@ body.null-reverie-page::before {
   .contact-panel,
   .project-grid,
   .step-grid,
-  .feature-grid {
+  .feature-grid,
+  .credits-panel {
     grid-template-columns: 1fr;
   }
 
